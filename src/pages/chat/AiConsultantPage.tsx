@@ -772,7 +772,7 @@ export const AiConsultantPage: React.FC = () => {
                   <button
                     onClick={() =>
                       handleSendMessage(
-                        "Tư vấn cho mình cấu hình PC chơi game tầm 20 - 25 triệu mượt mà các game hot hiện nay"
+                        "Tư vấn cho mình cấu hình PC chơi game tầm 20 - 25 triệu"
                       )
                     }
                     className="p-2.5 rounded-xl border border-slate-200 bg-white hover:border-blue-400 hover:shadow-sm transition-all group flex items-start gap-2.5 cursor-pointer text-left"
@@ -785,7 +785,7 @@ export const AiConsultantPage: React.FC = () => {
                         PC Gaming 20 - 25 Triệu
                       </h4>
                       <p className="text-[11px] text-slate-500 truncate mt-0.5">
-                        Tối ưu FPS cho Black Myth, GTA V, CS2
+                        PC tầm trung để chơi game
                       </p>
                     </div>
                   </button>
@@ -835,7 +835,7 @@ export const AiConsultantPage: React.FC = () => {
                   <button
                     onClick={() =>
                       handleSendMessage(
-                        "Chính sách bảo hành, đổi trả và giao hàng COD của TechCraft như thế nào?"
+                        "Chính sách bảo hành, đổi trả của TechCraft như thế nào?"
                       )
                     }
                     className="p-2.5 rounded-xl border border-slate-200 bg-white hover:border-blue-400 hover:shadow-sm transition-all group flex items-start gap-2.5 cursor-pointer text-left"
@@ -848,7 +848,7 @@ export const AiConsultantPage: React.FC = () => {
                         Chính Sách Cửa Hàng
                       </h4>
                       <p className="text-[11px] text-slate-500 truncate mt-0.5">
-                        Bảo hành, đổi trả và ship COD tận nơi
+                        Bảo hành, đổi trả
                       </p>
                     </div>
                   </button>
