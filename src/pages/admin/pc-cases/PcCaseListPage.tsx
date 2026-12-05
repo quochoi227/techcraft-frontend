@@ -383,7 +383,6 @@ export const PcCaseListPage: React.FC = () => {
         <div>
           <h1 className="text-2xl font-bold text-slate-900 tracking-tight flex items-center gap-2">
             <span>Quản lý Cấu hình PC Cases</span>
-            <span className="text-slate-500 font-medium text-lg">(PcCaseManagement)</span>
           </h1>
           <p className="text-sm text-slate-500 mt-1">
             Quản lý các bộ PC dựng sẵn, kiểm tra 8 ràng buộc tương thích phần cứng và cấp dữ liệu
