@@ -630,7 +630,7 @@ export const OrderListPage: React.FC = () => {
                       <td className="py-4 px-4 font-mono font-bold text-slate-900 whitespace-nowrap">
                         <div className="flex items-center gap-1.5">
                           <span className="text-blue-600 bg-blue-50 px-2 py-0.5 rounded-lg border border-blue-200">
-                            #{order.id.slice(0, 8).toUpperCase()}
+                            {order?.orderCode || order.id.slice(0, 8).toUpperCase()}
                           </span>
                           <button
                             type="button"

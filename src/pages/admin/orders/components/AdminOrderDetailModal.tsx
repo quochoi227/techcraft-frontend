@@ -149,7 +149,7 @@ export const AdminOrderDetailModal: React.FC<AdminOrderDetailModalProps> = ({
       order.totalAmount + (order.discountAmount || 0))
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 !mt-0 flex items-center justify-center p-4 sm:p-6 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
       <div
         className="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[92vh] animate-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
@@ -166,7 +166,7 @@ export const AdminOrderDetailModal: React.FC<AdminOrderDetailModalProps> = ({
                   Chi tiết đơn hàng quản trị
                 </h2>
                 <span className="font-mono text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-lg border border-blue-200">
-                  #{order.id.slice(0, 8).toUpperCase()}
+                  {order?.orderCode || order.id.slice(0, 8).toUpperCase()}
                 </span>
                 <button
                   type="button"

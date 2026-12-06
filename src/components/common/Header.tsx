@@ -34,6 +34,7 @@ export const Header: React.FC = () => {
 
   const { user, isAuthenticated, clearAuth } = useAuthStore()
   const cartCount = useCartStore((state) => state.getTotalCount())
+  const clearCart = useCartStore((state) => state.clearCart)
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault()
@@ -49,6 +50,7 @@ export const Header: React.FC = () => {
       // Bỏ qua lỗi mạng khi logout
     } finally {
       clearAuth()
+      clearCart()
       toast.success("Đã đăng xuất khỏi tài khoản thành công")
       navigate("/")
     }
@@ -156,7 +158,7 @@ export const Header: React.FC = () => {
             >
               <ShoppingCart className="w-5 h-5" />
               <span
-                className={`absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center transition-all duration-200 ${
+                className={`absolute top-0 right-0 min-w-4 h-4 px-1 rounded-full bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center transition-all duration-200 ${
                   cartCount > 0 ? "opacity-100 scale-100" : "opacity-0 scale-75 pointer-events-none"
                 }`}
               >

@@ -27,6 +27,7 @@ export type ChatIntent =
  */
 export interface ChatRequest {
   message: string
+  conversationId?: string
   history?: ChatMessage[]
 }
 
@@ -34,11 +35,44 @@ export interface ChatRequest {
  * Dữ liệu trả về từ Backend API POST /chat
  */
 export interface ChatResponse {
+  conversationId?: string | null
+  conversationTitle?: string | null
+  messageId?: string | null
   reply: string
   suggestedPcCases: PcCase[]
   policySources: string[]
   detectedIntent: ChatIntent
   timestamp: string
+}
+
+/**
+ * Tóm tắt cuộc trò chuyện trả về từ GET /chat/conversations & PATCH /chat/conversations/{id}
+ */
+export interface ChatConversationSummary {
+  id: string
+  title: string
+  createdAt: string
+  updatedAt: string
+}
+
+/**
+ * Tin nhắn lưu trong DB trả về từ GET /chat/conversations/{id}/messages
+ */
+export interface ChatMessageResponse {
+  id: string
+  role: "user" | "assistant"
+  content: string
+  detectedIntent?: ChatIntent | null
+  suggestedPcCases: PcCase[]
+  policySources: string[]
+  createdAt: string
+}
+
+/**
+ * Dữ liệu cập nhật tiêu đề cuộc trò chuyện (PATCH /chat/conversations/{id})
+ */
+export interface UpdateConversationTitleRequest {
+  title: string
 }
 
 /**

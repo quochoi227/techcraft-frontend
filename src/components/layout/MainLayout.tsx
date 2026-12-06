@@ -2,7 +2,6 @@ import React, { useEffect } from "react"
 import { Outlet, useLocation } from "react-router-dom"
 import { Header } from "@/components/common/Header"
 import { Footer } from "@/components/common/Footer"
-import { FloatingAiButton } from "@/components/common/FloatingAiButton"
 import { Toaster } from "sonner"
 import { useAuthStore } from "@/stores/authStore"
 import { useCartStore } from "@/stores/cartStore"
@@ -45,7 +44,6 @@ export const MainLayout: React.FC = () => {
         <Outlet />
       </main>
       {!isChatPage && <Footer />}
-      <FloatingAiButton />
       <Toaster richColors position="top-center" closeButton />
     </div>
   )
