@@ -294,7 +294,8 @@ export const VoucherListPage: React.FC = () => {
       setIsFormModalOpen(false)
       setVoucherToEdit(null)
     } catch (err: any) {
-      toast.error(err?.response?.data?.message || err?.message || "Không thể lưu mã giảm giá")
+      // toast.error(err?.response?.data?.message || err?.message || "Không thể lưu mã giảm giá")
+      console.error("Lỗi khi lưu voucher:", err)
     } finally {
       setIsSubmittingForm(false)
     }

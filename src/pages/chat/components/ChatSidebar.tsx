@@ -48,7 +48,7 @@ export const SUGGESTED_PROMPTS: SuggestedPrompt[] = [
     id: "pc-2",
     title: "PC Đồ họa & Render 3D",
     prompt:
-      "Mình cần build một bộ máy phục vụ thiết kế đồ họa 3D, dựng video 4K với ngân sách khoảng 35 triệu.",
+      "Mình cần build một bộ máy phục vụ thiết kế đồ họa, dựng video với ngân sách khoảng 35 triệu.",
     category: "pc_build",
     badge: "Đồ họa",
   },
@@ -56,7 +56,7 @@ export const SUGGESTED_PROMPTS: SuggestedPrompt[] = [
     id: "pc-3",
     title: "PC Văn phòng tiết kiệm",
     prompt:
-      "Gợi ý cấu hình PC phục vụ học tập, văn phòng và đa nhiệm mượt mà trong tầm giá dưới 20 triệu.",
+      "Gợi ý cấu hình PC phục vụ học tập, văn phòng trong tầm giá dưới 20 triệu.",
     category: "pc_build",
     badge: "Văn phòng",
   },
