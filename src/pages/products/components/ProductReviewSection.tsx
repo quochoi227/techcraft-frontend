@@ -94,7 +94,7 @@ export const ProductReviewSection: React.FC<ProductReviewSectionProps> = ({
         err?.response?.data?.message ||
         err?.message ||
         "Bạn chỉ có thể đánh giá linh kiện sau khi đã mua và nhận hàng thành công."
-      toast.error(msg)
+        console.error("Error submitting review:", msg)
     } finally {
       setIsSubmitting(false)
     }
