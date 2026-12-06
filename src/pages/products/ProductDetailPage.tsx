@@ -307,21 +307,6 @@ export const ProductDetailPage: React.FC = () => {
               </div>
             )}
 
-            {/* AI Assistant Quick Callout */}
-            <div className="p-4 rounded-2xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200/80 flex items-center justify-between gap-3 text-xs">
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0">
-                  <Bot className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="font-bold text-slate-900">Kiểm tra tương thích dàn PC?</div>
-                  <div className="text-slate-500">Nhờ AI kiểm tra linh kiện này có vừa case/nguồn của bạn không.</div>
-                </div>
-              </div>
-              <Button size="sm" variant="outline" asChild className="border-blue-200 text-blue-700 hover:bg-blue-100 text-xs shrink-0">
-                <Link to="/ai-consultant">Tư vấn AI</Link>
-              </Button>
-            </div>
           </div>
 
           {/* Right: Info, Price, Add to Cart (7 cols) */}
