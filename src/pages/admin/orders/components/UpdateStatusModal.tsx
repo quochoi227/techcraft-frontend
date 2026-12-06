@@ -95,7 +95,7 @@ export const UpdateStatusModal: React.FC<UpdateStatusModalProps> = ({
                 {isCancelling ? "Xác nhận hủy đơn hàng" : "Cập nhật trạng thái đơn"}
               </h3>
               <p className="text-xs text-slate-400">
-                Đơn hàng #{order.id.slice(0, 8).toUpperCase()} • {order.userFullName || order.userEmail}
+                Đơn hàng {order?.orderCode || order.id.slice(0, 8).toUpperCase()} • {order.userFullName || order.userEmail}
               </p>
             </div>
           </div>

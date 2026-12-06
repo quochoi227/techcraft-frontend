@@ -166,7 +166,7 @@ export const AdminOrderDetailModal: React.FC<AdminOrderDetailModalProps> = ({
                   Chi tiết đơn hàng quản trị
                 </h2>
                 <span className="font-mono text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-lg border border-blue-200">
-                  #{order.id.slice(0, 8).toUpperCase()}
+                  {order?.orderCode || order.id.slice(0, 8).toUpperCase()}
                 </span>
                 <button
                   type="button"
