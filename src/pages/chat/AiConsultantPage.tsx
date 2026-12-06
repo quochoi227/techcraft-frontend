@@ -814,7 +814,7 @@ export const AiConsultantPage: React.FC = () => {
                   <button
                     onClick={() =>
                       handleSendMessage(
-                        "Gợi ý cấu hình PC học tập, làm việc văn phòng giá rẻ khoảng 8 đến 12 triệu"
+                        "Gợi ý cấu hình PC học tập, làm việc văn phòng dưới 20 triệu"
                       )
                     }
                     className="p-2.5 rounded-xl border border-slate-200 bg-white hover:border-blue-400 hover:shadow-sm transition-all group flex items-start gap-2.5 cursor-pointer text-left"
@@ -827,7 +827,7 @@ export const AiConsultantPage: React.FC = () => {
                         PC Học Tập & Văn Phòng
                       </h4>
                       <p className="text-[11px] text-slate-500 truncate mt-0.5">
-                        Chạy êm ái, bền bỉ, tiết kiệm điện năng
+                        Nhu cầu cơ bản
                       </p>
                     </div>
                   </button>
